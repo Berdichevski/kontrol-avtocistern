@@ -1,0 +1,6 @@
+ultralytics>=8.3,<9
+git+https://github.com/ultralytics/CLIP.git@a13192f8cb767260d7dfd98c843b0716593169e7
+opencv-python-headless>=4.10,<5
+pillow>=10,<13
+python-dotenv>=1.0,<2
+requests>=2.32,<3
